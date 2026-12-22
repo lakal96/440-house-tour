@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="theme-color" content="#173e33"><title>440 House · Project library</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="library.css"><script defer src="library.js"></script>
+</head><body>
+<header><div class="shell bar"><div class="brand"><svg width="43" height="33" viewBox="0 0 43 33" aria-hidden="true"><path d="M1 14 20 2l20 12M6 11v20h31V12M14 30V15l6-4 7 4v15M21 30V16" fill="none" stroke="currentColor" stroke-width="2"/></svg>440 House</div><div class="access"><span id="mode">Invitation only</span><button id="lock" hidden>Lock</button></div></div></header>
+<main class="shell">
+<section class="hero">
+<div class="intro"><p class="over">440 &nbsp;/&nbsp; Project library</p><h1 id="heading">Welcome to<br>440 House.</h1><p id="subtitle">A private collection of drawings, trade details and quotation forms for the people building the house.</p></div>
+<svg viewBox="0 0 580 320" class="picture" aria-hidden="true" preserveAspectRatio="xMidYMax meet">
+<defs><pattern id="slats" width="7" height="9" patternUnits="userSpaceOnUse"><path d="M0 0v9" stroke="#c8d7be" stroke-width="1.5"/></pattern>
+<pattern id="panes" width="28" height="41" patternUnits="userSpaceOnUse"><rect width="28" height="41" stroke="#b2c9b6" fill="none"/></pattern>
+<g id="frond" fill="#86a890"><path d="M0 1Q65-48 107-4Q53-28 0 1Z"/><path d="M6-1Q68-63 108-6M2 0Q62-52 103 0M17-8Q80-32 104 5M29-15Q72-27 93 8" stroke="#93b094" fill="none"/></g>
+<g id="palm"><path d="M0 0Q-27-100 1-238M5 0Q-23-100 1-238" fill="#618b76" stroke="#aac0a2"/><g transform="translate(0 -236)"><use href="#frond" transform="rotate(-37)"/><use href="#frond" transform="rotate(0)"/><use href="#frond" transform="rotate(37) scale(.94)"/><use href="#frond" transform="rotate(79) scale(.77)"/><g transform="scale(-1 1)"><use href="#frond" transform="rotate(-23)"/><use href="#frond" transform="rotate(11)"/><use href="#frond" transform="rotate(51)"/></g></g></g></defs>
+<circle cx="294" cy="150" r="96" fill="#dd9166"/>
+<path d="M0 278Q31 243 45 256Q101 172 153 223T254 215Q293 139 384 213T487 156Q552 173 580 112V320H0Z" fill="#315846"/>
+<use href="#palm" transform="translate(473 302) scale(.96)"/><use href="#palm" transform="translate(88 300) scale(.61)"/>
+<g fill="#193f34" stroke="#d2dcc4" stroke-width="1.25"><path d="M38 302h536M145 302V167l105-60 104 60v135z"/><path d="M113 180l137-79 136 79v7l-136-78-137 78z"/><path d="M62 302v-78h411v78z"/><path d="M209 224v-71h82v71"/><path d="M217 217v-57h66v57zM174 282v-44h77v44zM317 302v-68h87v68" fill="url(#panes)"/><path d="M354 224v-44h93v44zM72 302v-68h60v68z" fill="url(#slats)"/><path d="M50 224h434v6H50zM155 302v-72M304 302v-72M420 230v72M33 308h507"/></g>
+</svg></section>
+<section id="gate"><div><h2>Open your invitation</h2><p>Use the complete link the owner sent you, or paste it here. The drawing library and walkthrough have separate invitations.</p></div><form id="unlock"><label for="inv">Private invitation link</label><div class="field"><input id="inv" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste the full link" required><button type="submit">Open ↗</button></div></form></section>
+<p id="notice" role="status" aria-live="polite"></p><noscript>Enable JavaScript to open an invitation.</noscript>
+<section id="library" hidden><div class="toolbar"><div role="group" aria-label="Filter files" id="filters"><button data-filter="All" aria-pressed="true">All files</button><button data-filter="Trade packs" aria-pressed="false">Trade packs</button><button data-filter="Quote request" aria-pressed="false">Quote request</button></div><span id="count"></span></div>
+<div id="collection"></div><p class="warning">For coordination and pricing only. Use signed drawings and approved site information before placing orders or starting work.</p></section>
+<div class="more"><div><h3>3D walkthrough</h3><p>Use your original WhatsApp invitation to enter the house.</p><button id="tour" class="text">Open with a tour link ↗</button></div>
+<div><h3>Owner workspace</h3><p>Sign in to GitHub with an invited account to see the private project records.</p><a href="https://github.com/lakal96/440-house/blob/main/RESOURCES.md" target="_blank" rel="noopener noreferrer">Open private library ↗</a></div></div>
+</main><footer class="shell"><span>440 House</span><span>Keep guest invitations private</span></footer>
+<dialog id="reader"><div class="tools"><strong id="fileTitle"></strong><button id="close" aria-label="Close preview">Close ×</button></div><div class="tools nav"><button id="prev" aria-label="Previous page">←</button><span id="page" aria-live="polite"></span><button id="next" aria-label="Next page">→</button><button id="zoom">Zoom in</button><button id="save">Get PDF ↓</button></div>
+<div id="stage"><img id="sheet" alt="Document preview" hidden><p id="loading" role="status"></p></div></dialog>
+</body></html>
